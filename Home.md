@@ -4,7 +4,7 @@ Lehe eesmärgiks on tutvustada mõningaid huvitavaid kassitõuge ja viidata veeb
 # Veebilehe loomise protsess
 Kuna puudus varasem kogemus veebilehtede arendamisel, siis pidin palju uut õppima. Raskuseks oli errorite lahendamine ja git bashi kasutama õppimine.
 # Mida õppisin
-* sain tuttavaks HTML-i, CSS-i ja natuke JavaScripti keeltega
+* sain tuttavaks HTML-i, CSS-i ja natuke JavaScripti kasutamisega
 * õppisin githubi ja git bashi kasutamist
 # Lingid kasutatud materjalidele:
 ## Pildid:
