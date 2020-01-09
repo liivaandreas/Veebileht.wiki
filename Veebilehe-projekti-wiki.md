@@ -1,4 +1,4 @@
-Veebilehe autor: Andreas Liiva
+# Veebilehe autor: Andreas Liiva
 # Lehe eesmärk ja sisu
 Lehe eesmärgiks on tutvustada mõningaid huvitavaid kassitõuge ja viidata veebilehtedele ning videotele, kust saada lisainformatsiooni.
 # Veebilehe loomise protsess
